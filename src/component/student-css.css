@@ -1,0 +1,26 @@
+.student-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* ✅ จัดกลางแนวนอน */
+  background-color: #fff0f5;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin: 20px auto;
+  width: fit-content;
+}
+
+.image-wrapper {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.profile-pic {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%; /* รูปวงกลม */
+  object-fit: cover;
+  border: 4px solid #f06292;
+}
